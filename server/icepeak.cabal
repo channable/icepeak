@@ -189,7 +189,7 @@ test-suite spec
     Paths_icepeak
 
   hs-source-dirs:   tests
-  ghc-options:      -Wall -Wno-orphans
+  ghc-options:      -Wall -Wno-orphans -O2 -threaded -rtsopts "-with-rtsopts=-N4"
   build-depends:
       aeson
     , async
