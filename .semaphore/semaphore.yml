@@ -17,8 +17,8 @@ blocks:
           - "checkout"
 
           # Download and verify Nix installation script.
-          - curl -o install-nix https://releases.nixos.org/nix/nix-2.24.10/install
-          - sha256sum --check .semaphore/install-nix-2.24.10.sha256
+          - curl -o install-nix https://releases.nixos.org/nix/nix-2.36.1/install
+          - sha256sum --check .semaphore/install-nix-2.36.1.sha256
 
           # This prologue contains commands aimed at preparing the Nix environment.
           - .semaphore/prologue.sh
