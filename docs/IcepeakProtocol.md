@@ -58,7 +58,7 @@ of a call that uses `durable` is `http://localhost:3000/foo/bar?durable`.
 
 Example if `durable` is **not** set:
 1. The client sends a PUT command to the server with a new value for `foo`.
-2. The server responds with a 202 (accepted) response immidiatly, before completing the action.
+2. The server responds with a 202 (accepted) response immediately, before completing the action.
 3. A GET request is send to the server from the same client,
     requesting the value for `foo`, but `foo` is not yet updated on the server.
 4. The server responds with an out-of-date copy of the data.

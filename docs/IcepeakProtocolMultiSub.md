@@ -13,7 +13,7 @@ The URL path:
 - points to the root of your icepeak service
 - has the query parameter `method` set to `reusable`
 
-The authorisation mechanism is a "subscription deadline timout": Initial websocket connection does not need authorisation, but if the client does not subscribe to a client before the server-configured timeout, then the connection will be closed un-politely, i.e the server will not send a WS close control message.
+The authorisation mechanism is a "subscription deadline timeout": Initial websocket connection does not need authorisation, but if the client does not subscribe to a client before the server-configured timeout, then the connection will be closed un-politely, i.e the server will not send a WS close control message.
 
 Timeout is set by the `--first-subscription-deadline-timeout` flag, the input is in terms of microseconds, the default value is `1000000` (1 second).
 
@@ -209,7 +209,7 @@ If the status code is `200`, the client can expect a payload from server that co
 }
 ```
 
-Example succesful unsubscribe response:
+Example successful unsubscribe response:
 ```javascript
 {
  "type": "unsubscribe",
